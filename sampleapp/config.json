@@ -1,0 +1,14 @@
+{
+    "model_app": {
+        "testapp": {
+            "enable": true,
+            "discription": "Test Application for Registration",
+            "param": {
+                "test_string": "hello_world",
+                "test_number": 42,
+                "report_interval": 5,
+                "log_level": "debug"
+            }
+        }
+    }
+}

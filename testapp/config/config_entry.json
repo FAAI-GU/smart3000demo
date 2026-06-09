@@ -1,0 +1,17 @@
+{
+    "model_app": {
+        "testapp": {
+            "enable": true,
+            "discription": "Simple test application for Smart3000",
+            "param": {
+                "mark": true,
+                "full_snap": false,
+                "target_snap": false,
+                "report_mode": 1,
+                "report_interval": 3,
+                "score": 50,
+                "subscribe": ["image"]
+            }
+        }
+    }
+}
